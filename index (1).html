@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Esta linha faz o site funcionar bem no celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bíblianometro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="caixa">
+    <h1 class="logo">📖 Bíblianometro</h1>
+
+    <!-- TELA 1: CADASTRO -->
+    <section id="tela-cadastro" class="tela ativa">
+      <p>Descubra o quanto você conhece da Bíblia!</p>
+      <input id="campo-nick" type="text" maxlength="15" placeholder="Digite seu nickname">
+      <p id="erro-nick" class="erro"></p>
+      <button id="btn-comecar" class="botao">Começar</button>
+      <details>
+        <summary>Instruções</summary>
+        <p>1) Escreva seu nickname. 2) Escolha o nível. 3) Responda as 10 perguntas. 4) Veja seu resultado!</p>
+      </details>
+    </section>
+
+    <!-- TELA 2: NÍVEL -->
+    <section id="tela-nivel" class="tela">
+      <p>Olá, <strong id="ola-nick"></strong>! Escolha o nível:</p>
+      <button class="botao nivel" data-nivel="facil">😇 Fácil</button>
+      <button class="botao nivel" data-nivel="medio">🤔 Médio</button>
+      <button class="botao nivel" data-nivel="dificil">🔥 Difícil</button>
+      <button class="botao nivel" data-nivel="variado">🎲 Variado</button>
+    </section>
+
+    <!-- TELA 3: PERGUNTAS -->
+    <section id="tela-quiz" class="tela">
+      <div class="barra"><div id="progresso"></div></div>
+      <p id="contador"></p>
+      <div id="emoji-pergunta" class="emoji"></div>
+      <h2 id="texto-pergunta"></h2>
+      <div id="respostas"></div>
+      <p id="feedback"></p>
+    </section>
+
+    <!-- TELA 4: RESULTADO -->
+    <section id="tela-resultado" class="tela">
+      <h2 id="titulo-resultado"></h2>
+      <p>✅ Acertos: <strong id="res-acertos"></strong> &nbsp; ❌ Erros: <strong id="res-erros"></strong></p>
+      <h3>🏆 Pontuações salvas</h3>
+      <ol id="lista-historico"></ol>
+      <button id="btn-jogar-de-novo" class="botao">Jogar de novo</button>
+      <button id="btn-limpar" class="botao secundario">Apagar histórico</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
